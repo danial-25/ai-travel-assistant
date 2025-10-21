@@ -1,0 +1,5 @@
+.env
+polarity-distilbert
+chroma
+place_details.json
+__pycache__
